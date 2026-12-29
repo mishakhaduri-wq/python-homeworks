@@ -28,6 +28,7 @@ persons = [
 while True:
     input_name = input("Enter a name (or 'stop' to quit): ").strip().capitalize()
     if input_name == 'Stop':
+        print("Clossing program")
         break
     
     for first_name, last_name, age in persons:
